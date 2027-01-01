@@ -3,11 +3,13 @@
 </h1>
 
 <h3 align="center">
-  Security-focused Engineer | Reliability-minded | Architect in the making
+  Security-focused Engineer | Reliability-minded | Systems Architecture
 </h3>
 
 <p align="center">
-  I design and automate systems with an emphasis on security, reliability, and clear architectural intent.
+  I design and automate infrastructure with an emphasis on security, reliability, and thoughtful architectural decisions.
+
+My work sits at the intersection of cloud infrastructure, security engineering, and automation, with a focus on building systems that are resilient, maintainable, and secure by design.
 </p>
 
 <p align="center">
